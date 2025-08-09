@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Backend\\API\\VideoGameApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94E58C8C-5B82-4DD8-8ACA-DD9395632F6D}|VideoGameApi\\VideoGameApi.csproj|g:\\backend\\api\\videogameapi\\videogameapi\\controllers\\videogamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94E58C8C-5B82-4DD8-8ACA-DD9395632F6D}|VideoGameApi\\VideoGameApi.csproj|solutionrelative:videogameapi\\controllers\\videogamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94E58C8C-5B82-4DD8-8ACA-DD9395632F6D}|VideoGameApi\\VideoGameApi.csproj|g:\\backend\\api\\videogameapi\\videogameapi\\data\\videogamedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94E58C8C-5B82-4DD8-8ACA-DD9395632F6D}|VideoGameApi\\VideoGameApi.csproj|solutionrelative:videogameapi\\data\\videogamedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94E58C8C-5B82-4DD8-8ACA-DD9395632F6D}|VideoGameApi\\VideoGameApi.csproj|g:\\backend\\api\\videogameapi\\videogameapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94E58C8C-5B82-4DD8-8ACA-DD9395632F6D}|VideoGameApi\\VideoGameApi.csproj|solutionrelative:videogameapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\Backend\\API\\VideoGameApi\\VideoGameApi\\Program.cs",
+              "RelativeDocumentMoniker": "VideoGameApi\\Program.cs",
+              "ToolTip": "G:\\Backend\\API\\VideoGameApi\\VideoGameApi\\Program.cs",
+              "RelativeToolTip": "VideoGameApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:07:20.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VideoGameDbContext.cs",
+              "DocumentMoniker": "G:\\Backend\\API\\VideoGameApi\\VideoGameApi\\Data\\VideoGameDbContext.cs",
+              "RelativeDocumentMoniker": "VideoGameApi\\Data\\VideoGameDbContext.cs",
+              "ToolTip": "G:\\Backend\\API\\VideoGameApi\\VideoGameApi\\Data\\VideoGameDbContext.cs",
+              "RelativeToolTip": "VideoGameApi\\Data\\VideoGameDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T13:54:22.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VideoGameController.cs",
+              "DocumentMoniker": "G:\\Backend\\API\\VideoGameApi\\VideoGameApi\\Controllers\\VideoGameController.cs",
+              "RelativeDocumentMoniker": "VideoGameApi\\Controllers\\VideoGameController.cs",
+              "ToolTip": "G:\\Backend\\API\\VideoGameApi\\VideoGameApi\\Controllers\\VideoGameController.cs*",
+              "RelativeToolTip": "VideoGameApi\\Controllers\\VideoGameController.cs*",
+              "ViewState": "AgIAADUAAAAAAAAAAAAQwEEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:25:59.829Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
